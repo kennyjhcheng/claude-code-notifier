@@ -15,6 +15,12 @@ Messages show the last 3 path segments from the current working directory.
 - `terminal-notifier` (`brew install terminal-notifier`)
 - `jq` (`brew install jq`)
 
+## Install (One-line)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/kennyjhcheng/claude-code-notifier/main/scripts/install-hooks.sh | bash
+```
+
 ## Install (Plugin)
 
 ```bash
