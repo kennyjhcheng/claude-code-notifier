@@ -1,0 +1,7 @@
+{
+  "name": "claude-code-notifier",
+  "description": "macOS banner notifications for Claude Code hooks (input needed, permission required, and done)",
+  "author": {
+    "name": "kennyjhcheng"
+  }
+}
